@@ -1,0 +1,9 @@
+/* Keep embedded scientific diagrams proportional on narrow displays. */
+span.image.fit img.yems-responsive-illustration {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  height: auto !important;
+  object-fit: contain;
+  aspect-ratio: auto;
+}
