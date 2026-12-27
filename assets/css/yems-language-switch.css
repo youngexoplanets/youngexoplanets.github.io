@@ -58,45 +58,56 @@
   }
 }
 
-/* Compact, linked recognition note in the homepage hero. */
+/* A quiet editorial highlight below the hero's section links. */
 .yems-hero .yems-hero-news {
-  margin: 0 0 1.5rem;
-  font-size: 0.91rem;
-  line-height: 1.55;
+  max-width: 38rem;
+  margin: 1rem 0 1.35rem;
+  font-size: 0.89rem;
+  line-height: 1.45;
 }
 .yems-hero .yems-hero-news a {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  column-gap: 0.4rem;
-  row-gap: 0.1rem;
+  gap: 0.8rem;
+  width: fit-content;
   max-width: 100%;
-  padding: 0.65rem 0.9rem;
-  border: 1px solid rgba(255,255,255,0.44);
-  border-radius: 0.6rem;
-  background: rgba(12,15,28,0.55);
+  padding: 0.7rem 0.9rem;
+  background: linear-gradient(90deg, rgba(138, 51, 81, 0.30), rgba(15, 18, 32, 0.44));
+  border: 0;
+  border-left: 3px solid #eaa09c;
+  border-radius: 0.25rem 0.55rem 0.55rem 0.25rem;
   color: #fff;
   text-decoration: none;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
-  transition: background-color 160ms ease, border-color 160ms ease;
+  transition: background-color 160ms ease;
 }
 .yems-hero .yems-hero-news a:hover,
 .yems-hero .yems-hero-news a:focus-visible {
-  background: rgba(12,15,28,0.78);
-  border-color: #fff;
+  background: linear-gradient(90deg, rgba(163, 59, 94, 0.48), rgba(15, 18, 32, 0.65));
   color: #fff;
 }
 .yems-hero .yems-hero-news a:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid #eaa09c;
   outline-offset: 3px;
 }
-.yems-hero .yems-hero-news-tag {
+.yems-hero .yems-hero-news-label {
+  color: #ffc3bd;
   font-weight: 700;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
 }
+.yems-hero .yems-hero-news-copy {
+  flex: 1;
+  font-weight: 500;
+}
+.yems-hero .yems-hero-news-copy em { font-style: italic; }
 .yems-hero .yems-hero-news-arrow {
-  font-size: 1rem;
+  color: #ffc3bd;
+  font-size: 1.05rem;
 }
-@media (max-width: 480px) {
-  .yems-hero .yems-hero-news { font-size: 0.83rem; margin-bottom: 1.2rem; }
-  .yems-hero .yems-hero-news a { padding: 0.55rem 0.75rem; }
+@media (max-width: 736px) {
+  .yems-hero .yems-hero-news { margin: 1.1rem 0 1.25rem; font-size: 0.83rem; }
+  .yems-hero .yems-hero-news a { gap: 0.45rem; flex-wrap: wrap; padding: 0.65rem 0.8rem; }
+  .yems-hero .yems-hero-news-label { width: 100%; }
+  .yems-hero .yems-hero-news-arrow { margin-left: auto; }
 }
