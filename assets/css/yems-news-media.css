@@ -7,3 +7,21 @@ span.image.fit img.yems-responsive-illustration {
   object-fit: contain;
   aspect-ratio: auto;
 }
+
+/* Portrait social graphic: comfortable reading width on desktop, proportional on mobile. */
+figure.yems-award-poster {
+  max-width: 520px;
+  width: 100%;
+  margin: 2.2em auto;
+}
+figure.yems-award-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+figure.yems-award-poster figcaption {
+  margin-top: .5em;
+  font-size: .8em;
+  opacity: .85;
+  line-height: 1.45;
+}
