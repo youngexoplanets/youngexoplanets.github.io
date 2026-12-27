@@ -111,3 +111,23 @@
   .yems-hero .yems-hero-news-label { width: 100%; }
   .yems-hero .yems-hero-news-arrow { margin-left: auto; }
 }
+
+/* Center the YEMS logo in the About section on mobile devices. */
+@media (max-width: 736px) {
+  .yems-about-section .yems-about-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 1rem auto 1.4rem;
+    text-align: center;
+  }
+  .yems-about-section .yems-about-brand img {
+    display: block;
+    float: none !important;
+    width: auto;
+    max-width: min(200px, 70vw);
+    height: auto;
+    margin: 0 auto;
+  }
+}
